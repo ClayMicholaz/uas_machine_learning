@@ -1,0 +1,27 @@
+﻿# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Local/private image data and generated features
+/dataset/
+/hog_features_with_target.csv
+/capture_sessions.csv
+/joshantest.jpeg
+/joshantest2.jpeg
+/mikotest.jpeg
+/nictest.jpeg
+/samtest.jpeg
+
+# Trained model artifacts
+/models/*.joblib
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+opencv-python<5
+numpy
+pandas
+scikit-learn
+scikit-image
+matplotlib
+seaborn
+joblib
+jupyter
+ipykernel
+pillow
+pillow-heif
